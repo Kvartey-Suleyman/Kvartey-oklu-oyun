@@ -1,0 +1,35 @@
+{
+ "name": "Kvartey Games",
+ "short_name": "Kvartey",
+ "description": "Türkçe mini oyun koleksiyonu",
+ "lang": "tr",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#067f89",
+ "theme_color": "#067f89",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
